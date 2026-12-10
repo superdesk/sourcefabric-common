@@ -42,7 +42,7 @@
         "chokidar": "^3.5.3",
         "enzyme": "^3.11.0",
         "enzyme-adapter-react-16": "^1.15.7",
-        "glob": "^10.3.10",
+        "glob": "^14.0.6",
         "jsdom": "20.0.0",
         "jsdom-global": "3.0.2",
         "mocha": "8.4.0",
